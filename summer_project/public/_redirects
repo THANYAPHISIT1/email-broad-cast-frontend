@@ -1,0 +1,2 @@
+# Netlify: serve index.html for every path so deep links like /customers work.
+/*    /index.html   200
